@@ -13,17 +13,6 @@ Software engineer at Acelera Hub and founder of Solutions Lab. I build backend s
 - **Infrastructure:** AWS, Docker, Terraform, CI/CD
 - **Observability:** OpenTelemetry, Grafana, Prometheus, Jaeger
 
-### Selected Projects
-
-**[Copito Agent](https://github.com/cauacouto/copito-agent)**  
-AI agent powered by hybrid RAG and tool calling, achieving 96% retrieval recall and a 74% reduction in router latency.
-
-**[BTC Monitor](https://github.com/cauacouto/btc-monitor)**  
-Event-driven cryptocurrency monitoring platform with AI-generated briefings, provider fallback and distributed observability.
-
-**[Event-Driven Commerce](https://github.com/cauacouto/event-driven-commerce)**  
-Distributed e-commerce architecture built with Java, Spring Boot, RabbitMQ and Redis.
-
 ### Connect
 
 [LinkedIn](https://www.linkedin.com/in/cauã-couto) · [Email](mailto:cauacouto022@gmail.com)
